@@ -1,0 +1,41 @@
+{
+  "per_model": {
+    "log_reg": {
+      "accuracy": 0.7338,
+      "precision": 0.6032,
+      "recall": 0.7037,
+      "f1": 0.6496
+    },
+    "random_forest": {
+      "accuracy": 0.7792,
+      "precision": 0.7083,
+      "recall": 0.6296,
+      "f1": 0.6667
+    },
+    "svm": {
+      "accuracy": 0.7013,
+      "precision": 0.5526,
+      "recall": 0.7778,
+      "f1": 0.6462
+    },
+    "knn": {
+      "accuracy": 0.7338,
+      "precision": 0.6383,
+      "recall": 0.5556,
+      "f1": 0.5941
+    },
+    "decision_tree": {
+      "accuracy": 0.7078,
+      "precision": 0.6047,
+      "recall": 0.4815,
+      "f1": 0.5361
+    }
+  },
+  "best_model": {
+    "name": "random_forest",
+    "accuracy": 0.7792,
+    "precision": 0.7083,
+    "recall": 0.6296,
+    "f1": 0.6667
+  }
+}
